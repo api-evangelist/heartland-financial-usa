@@ -49,7 +49,7 @@ accessModel:
   - finops
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/heartland-financial-usa.png
 tags:
